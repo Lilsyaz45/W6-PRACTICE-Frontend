@@ -1,0 +1,21 @@
+
+import Header from "./components/Header";
+import Scores from "./components/Scores";
+import { ENGLISH_RESULTS, HTML_RESULTS, JAVA_RESULTS, PYTHON_RESULTS } from "./data";
+
+function App() {
+  return (
+    <>
+     <Header batchname="PNC batch 2024" />
+     <main className="scores-container">
+        <Scores courseName="HTML" courseResults={HTML_RESULTS} />
+        <Scores courseName="Java" courseResults={JAVA_RESULTS} />
+        <Scores courseName="Python" courseResults={PYTHON_RESULTS} />
+        <Scores courseName="English" courseResults={ENGLISH_RESULTS} />
+     </main>
+
+    </>
+  )
+}
+
+export default App;
